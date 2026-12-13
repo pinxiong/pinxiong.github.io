@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="1440" height="720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a1024"/><stop offset="1" stop-color="#0d1c3a"/>
+</linearGradient>
+</defs>
+<rect width="1440" height="720" fill="url(#bg)"/>
+<text x="60" y="66" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#e8f1ff">The preview is an encoding, not a summary</text>
+<text x="60" y="106" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#8fb3e3">2,000 records in, 480 rows on screen, 1,520 still on disk</text>
+
+<!-- left: whole file -->
+<rect x="60" y="160" width="330" height="250" rx="14" fill="#16233f" stroke="#3b6fd4" stroke-width="3"/>
+<text x="84" y="204" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#93b8f5">WHOLE ANSWER</text>
+<text x="84" y="252" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#ffffff">124,920</text>
+<text x="84" y="286" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">characters in content/1.json</text>
+<text x="84" y="332" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#dbe7ff">2,000 records</text>
+<text x="84" y="372" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#8fb3e3">122 KiB on disk</text>
+
+<!-- arrow -->
+<path d="M390 285 H500" fill="none" stroke="#3b6fd4" stroke-width="4"/>
+<text x="412" y="266" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#8fb3e3">fit::fit()</text>
+
+<!-- middle: preview -->
+<rect x="500" y="160" width="380" height="250" rx="14" fill="#0d3b3a" stroke="#0d9488" stroke-width="4"/>
+<text x="524" y="204" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#5eead4">PRINTED VIEW</text>
+<text x="524" y="252" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#ffffff">14,595</text>
+<text x="524" y="286" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#a7f3e6">chars in the 480-row table view</text>
+<text x="524" y="332" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#5eead4">11%</text>
+<text x="524" y="372" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#a7f3e6">header: search .items with jq</text>
+<text x="524" y="400" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#7fd4c8">Stdout adds a header, a card and a footer.</text>
+
+<!-- arrow -->
+<path d="M880 285 H990" fill="none" stroke="#0d9488" stroke-width="4"/>
+<text x="896" y="270" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#7fd4c8">1520</text>
+
+<!-- right: disk -->
+<rect x="990" y="160" width="390" height="250" rx="14" fill="#2a1f4a" stroke="#7c3aed" stroke-width="3"/>
+<text x="1014" y="204" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#c3a8f5">STILL ADDRESSED</text>
+<text x="1014" y="252" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#ffffff">1,520</text>
+<text x="1014" y="286" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#d9c9f7">rows named in the view footer</text>
+<text x="1014" y="332" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#d9c9f7">… and 1520 more records</text>
+<text x="1014" y="372" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#d9c9f7">one jq filter retrieves 5</text>
+
+<!-- lower band: two proofs -->
+<rect x="60" y="452" width="620" height="220" rx="14" fill="#101c38" stroke="#1e2d4d" stroke-width="2"/>
+<text x="84" y="498" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="bold" fill="#e8f1ff">PROOF 1 — decode()</text>
+<text x="84" y="540" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">Rebuild JSON from the table view.</text>
+<text x="84" y="576" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">Matches the leading 480 records</text>
+<text x="84" y="612" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">byte for byte.</text>
+<text x="84" y="650" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="bold" fill="#5eead4">Every kept value survived.</text>
+
+<rect x="760" y="452" width="620" height="220" rx="14" fill="#101c38" stroke="#1e2d4d" stroke-width="2"/>
+<text x="784" y="498" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="bold" fill="#e8f1ff">PROOF 2 — jq</text>
+<text x="784" y="540" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">Filter the saved file for payments.</text>
+<text x="784" y="576" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">Returns exactly 5 rows from</text>
+<text x="784" y="612" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#b9cdf0">the saved content/1.json.</text>
+<text x="784" y="650" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="bold" fill="#5eead4">110,325 chars are outside that table view.</text>
+</svg>

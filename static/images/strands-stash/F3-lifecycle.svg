@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="1440" height="720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a1024"/><stop offset="1" stop-color="#0d1c3a"/>
+</linearGradient>
+</defs>
+<rect width="1440" height="720" fill="url(#bg)"/>
+<text x="60" y="66" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#e8f1ff">The life of a session, eight steps</text>
+<text x="60" y="106" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#8fb3e3">docs/user/how-it-works.md:45-71</text>
+
+<!-- row 1: steps 1-4 -->
+<g font-family="Helvetica,Arial,sans-serif">
+<rect x="60" y="160" width="290" height="150" rx="12" fill="#16305e" stroke="#3b6fd4" stroke-width="3"/>
+<text x="80" y="200" font-size="26" font-weight="bold" fill="#93b8f5">1  CREATE</text>
+<text x="80" y="238" font-size="21" fill="#dbe7ff">stash create starts</text>
+<text x="80" y="268" font-size="21" fill="#dbe7ff">the daemon, stores</text>
+<text x="80" y="298" font-size="21" fill="#dbe7ff">the config</text>
+
+<rect x="410" y="160" width="290" height="150" rx="12" fill="#16305e" stroke="#3b6fd4" stroke-width="3"/>
+<text x="430" y="200" font-size="26" font-weight="bold" fill="#93b8f5">2  HYDRATE</text>
+<text x="430" y="238" font-size="21" fill="#dbe7ff">lists recent records</text>
+<text x="430" y="268" font-size="21" fill="#dbe7ff">runs prefetch searches</text>
+<text x="430" y="298" font-size="21" fill="#dbe7ff">— H2</text>
+
+<rect x="760" y="160" width="290" height="150" rx="12" fill="#16305e" stroke="#3b6fd4" stroke-width="3"/>
+<text x="780" y="200" font-size="26" font-weight="bold" fill="#93b8f5">3  SESSION</text>
+<text x="780" y="238" font-size="21" fill="#dbe7ff">integration gives a</text>
+<text x="780" y="268" font-size="21" fill="#dbe7ff">digest; harness adds</text>
+<text x="780" y="298" font-size="21" fill="#dbe7ff">it after steering</text>
+
+<rect x="1110" y="160" width="270" height="150" rx="12" fill="#0d3b3a" stroke="#0d9488" stroke-width="3"/>
+<text x="1130" y="200" font-size="26" font-weight="bold" fill="#5eead4">4  WORK</text>
+<text x="1130" y="238" font-size="21" fill="#d3f5ef">agent reads pages,</text>
+<text x="1130" y="268" font-size="21" fill="#d3f5ef">browses, searches</text>
+<text x="1130" y="298" font-size="21" fill="#d3f5ef">— H1</text>
+</g>
+
+<path d="M350 235 H410" fill="none" stroke="#3b6fd4" stroke-width="3"/>
+<path d="M700 235 H760" fill="none" stroke="#3b6fd4" stroke-width="3"/>
+<path d="M1050 235 H1110" fill="none" stroke="#0d9488" stroke-width="3"/>
+<path d="M1245 310 V380" fill="none" stroke="#0d9488" stroke-width="3"/>
+
+<!-- row 2: steps 5-8, reversed flow right to left -->
+<g font-family="Helvetica,Arial,sans-serif">
+<rect x="1110" y="380" width="270" height="150" rx="12" fill="#16305e" stroke="#3b6fd4" stroke-width="3"/>
+<text x="1130" y="420" font-size="26" font-weight="bold" fill="#93b8f5">5  NOTES</text>
+<text x="1130" y="458" font-size="21" fill="#dbe7ff">extraction asks the</text>
+<text x="1130" y="488" font-size="21" fill="#dbe7ff">main agent to write</text>
+<text x="1130" y="518" font-size="21" fill="#dbe7ff">a note</text>
+
+<rect x="760" y="380" width="290" height="150" rx="12" fill="#0d3b3a" stroke="#0d9488" stroke-width="3"/>
+<text x="780" y="420" font-size="26" font-weight="bold" fill="#5eead4">6  TURN END</text>
+<text x="780" y="458" font-size="21" fill="#d3f5ef">daemon reads tool calls</text>
+<text x="780" y="488" font-size="21" fill="#d3f5ef">to learn which files</text>
+<text x="780" y="518" font-size="21" fill="#d3f5ef">were read — H3</text>
+
+<rect x="410" y="380" width="290" height="150" rx="12" fill="#16305e" stroke="#3b6fd4" stroke-width="3"/>
+<text x="430" y="420" font-size="26" font-weight="bold" fill="#93b8f5">7  WRITE-BACK</text>
+<text x="430" y="458" font-size="21" fill="#dbe7ff">turns sent as events</text>
+<text x="430" y="488" font-size="21" fill="#dbe7ff">to sources with</text>
+<text x="430" y="518" font-size="21" fill="#dbe7ff">write.trajectory</text>
+
+<rect x="60" y="380" width="290" height="150" rx="12" fill="#16305e" stroke="#3b6fd4" stroke-width="3"/>
+<text x="80" y="420" font-size="26" font-weight="bold" fill="#93b8f5">8  NEXT SESSION</text>
+<text x="80" y="458" font-size="21" fill="#dbe7ff">new records show at</text>
+<text x="80" y="488" font-size="21" fill="#dbe7ff">the next hydration</text>
+<text x="80" y="518" font-size="21" fill="#dbe7ff">for every reader</text>
+</g>
+
+<path d="M1110 455 H1050" fill="none" stroke="#0d9488" stroke-width="3"/>
+<path d="M760 455 H700" fill="none" stroke="#3b6fd4" stroke-width="3"/>
+<path d="M410 455 H350" fill="none" stroke="#3b6fd4" stroke-width="3"/>
+
+<!-- three owners -->
+<rect x="60" y="576" width="420" height="112" rx="12" fill="#1a2544" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="614" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#cfe0ff">HARNESS</text>
+<text x="80" y="648" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#b9cdf0">owns the window, steering, hooks</text>
+<text x="80" y="676" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#b9cdf0">decides what enters model context</text>
+
+<rect x="496" y="576" width="420" height="112" rx="12" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="516" y="614" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#5eead4">DAEMON</text>
+<text x="516" y="648" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#a7f3e6">writes files, search, hydration</text>
+<text x="516" y="676" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#a7f3e6">cache policy and write-back</text>
+
+<rect x="932" y="576" width="448" height="112" rx="12" fill="#2a1f4a" stroke="#7c3aed" stroke-width="2"/>
+<text x="952" y="614" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="bold" fill="#c3a8f5">SOURCES</text>
+<text x="952" y="648" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#d9c9f7">keep the data; the mount is a view</text>
+<text x="952" y="676" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#d9c9f7">retention, deletion, access control</text>
+</svg>

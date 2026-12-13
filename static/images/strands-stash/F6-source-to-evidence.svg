@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 720" width="1440" height="720">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a1024"/><stop offset="1" stop-color="#0d1c3a"/>
+</linearGradient>
+</defs>
+<rect width="1440" height="720" fill="url(#bg)"/>
+<text x="60" y="66" font-family="Helvetica,Arial,sans-serif" font-size="40" font-weight="bold" fill="#e8f1ff">Each source claim maps to a recorded run</text>
+<text x="60" y="106" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#8fb3e3">Reading the source first, then asking the binary to agree</text>
+
+<text x="70" y="156" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#7f9cc9">SOURCE ASSERTION</text>
+<text x="830" y="156" font-family="Helvetica,Arial,sans-serif" font-size="22" fill="#7f9cc9">EVIDENCE FILE</text>
+
+<!-- rows -->
+<g font-family="Helvetica,Arial,sans-serif">
+<rect x="60" y="170" width="640" height="70" rx="10" fill="#16233f" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="212" font-size="22" fill="#dbe7ff">decode() reverses the view  ·  H1 ✓ corrected</text>
+<rect x="820" y="170" width="560" height="70" rx="10" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="840" y="212" font-size="21" fill="#a7f3e6">e1-reversible.json, 06-tool-call.txt</text>
+
+<rect x="60" y="252" width="640" height="70" rx="10" fill="#16233f" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="294" font-size="22" fill="#dbe7ff">FILL_LIMIT + note() give an address  ·  H1 ✓</text>
+<rect x="820" y="252" width="560" height="70" rx="10" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="840" y="294" font-size="21" fill="#a7f3e6">06-tool-call.txt, 07-jq-filter.txt</text>
+
+<rect x="60" y="334" width="640" height="70" rx="10" fill="#16233f" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="376" font-size="22" fill="#dbe7ff">exit 0 on a failed call  ·  not predicted</text>
+<rect x="820" y="334" width="560" height="70" rx="10" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="840" y="376" font-size="21" fill="#a7f3e6">08-*, 09, 10, exit-codes.txt</text>
+
+<rect x="60" y="416" width="640" height="70" rx="10" fill="#16233f" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="458" font-size="22" fill="#dbe7ff">create is an idempotent ensure  ·  not predicted</text>
+<rect x="820" y="416" width="560" height="70" rx="10" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="840" y="458" font-size="21" fill="#a7f3e6">02, 03, 12-update.txt</text>
+
+<rect x="60" y="498" width="640" height="70" rx="10" fill="#16233f" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="540" font-size="22" fill="#dbe7ff">SHA-256 ownership ledger  ·  H4 ✓</text>
+<rect x="820" y="498" width="560" height="70" rx="10" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="840" y="540" font-size="21" fill="#a7f3e6">12-projection.json, 12-readonly-edit.txt</text>
+
+<rect x="60" y="580" width="640" height="70" rx="10" fill="#16233f" stroke="#3b6fd4" stroke-width="2"/>
+<text x="80" y="622" font-size="22" fill="#dbe7ff">harness owns the window  ·  D2 ✓</text>
+<rect x="820" y="580" width="560" height="70" rx="10" fill="#0d3b3a" stroke="#0d9488" stroke-width="2"/>
+<text x="840" y="622" font-size="21" fill="#a7f3e6">13-mcp-tools.txt</text>
+</g>
+
+<!-- connectors -->
+<path d="M700 205 H820" fill="none" stroke="#3b6fd4" stroke-width="2"/>
+<path d="M700 287 H820" fill="none" stroke="#3b6fd4" stroke-width="2"/>
+<path d="M700 369 H820" fill="none" stroke="#3b6fd4" stroke-width="2"/>
+<path d="M700 451 H820" fill="none" stroke="#3b6fd4" stroke-width="2"/>
+<path d="M700 533 H820" fill="none" stroke="#3b6fd4" stroke-width="2"/>
+<path d="M700 615 H820" fill="none" stroke="#3b6fd4" stroke-width="2"/>
+
+<rect x="60" y="666" width="1320" height="42" rx="8" fill="#101c38" stroke="#1e2d4d" stroke-width="2"/>
+<text x="80" y="694" font-family="Helvetica,Arial,sans-serif" font-size="21" fill="#8fb3e3">H2 and H3 are source readings in this article; the bench runs no hydration or eviction experiment.</text>
+</svg>
