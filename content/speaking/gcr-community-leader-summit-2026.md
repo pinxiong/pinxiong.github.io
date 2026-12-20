@@ -42,7 +42,7 @@ The **Outstanding Community Builder** award (年度最佳 CB) went to six builde
 The citation covers the second half of 2026: talks like [The End of Tech Debt Is AI](/speaking/aws-community-day-2026-shenzhen/) at AWS Community Day Shenzhen, the writing on this blog, and the ongoing User Group work in between.
 
 <figure class="talk-photos-wide">
-  <img src="/images/speaking/gcr-community-leader-summit-2026/certificate.jpg" alt="The Outstanding Community Builder certificate presented to Pin Xiong by Amazon Web Services Builder Community GCR, December 2026">
+  <img src="/images/speaking/gcr-community-leader-summit-2026/certificate.jpg?v=2" alt="The Outstanding Community Builder certificate presented to Pin Xiong by Amazon Web Services Builder Community GCR, December 2026">
   <figcaption>The certificate. Outstanding Community Builder, AWS Builder Community GCR 2026.</figcaption>
 </figure>
 
