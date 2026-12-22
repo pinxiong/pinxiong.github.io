@@ -52,7 +52,7 @@ Two days, four frames: the ceremony, the community, the game and the table.
 
 <div class="talk-photos">
   <figure class="talk-photos-wide">
-    <img src="/images/speaking/gcr-community-leader-summit-2026/group-photo.jpg" alt="Group photo of all community leaders at the 2026 GCR Community Leader Summit, holding the 亚马逊云科技 User Group banner under the summit banner">
+    <img src="/images/speaking/gcr-community-leader-summit-2026/group-photo.jpg?v=2" alt="Group photo of all community leaders at the 2026 GCR Community Leader Summit, holding the 亚马逊云科技 User Group banner under the summit banner">
     <figcaption>The community. GCR User Group leaders under the summit banner, with the 亚马逊云科技 User Group flag up front.</figcaption>
   </figure>
   <figure>
