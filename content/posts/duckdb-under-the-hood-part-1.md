@@ -3,7 +3,7 @@ title: "DuckDB Under the Hood, Part 1: How a SQL Query Travels from Disk to Resu
 date: 2026-12-25
 draft: false
 description: "A source-level map of how DuckDB turns five lines of SQL into results: two maps, four cost layers, 2,048-row vectors, 122,880-row groups and three pinned C++ excerpts."
-tags: ["duckdb", "database", "olap", "sql", "architecture"]
+tags: ["ai", "agents", "duckdb", "database", "olap", "sql", "architecture"]
 images: ["/images/duckdb-under-the-hood-part-1/cover.png"]
 cover:
   image: "/images/duckdb-under-the-hood-part-1/cover.png"
