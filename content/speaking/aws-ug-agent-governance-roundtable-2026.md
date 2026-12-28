@@ -7,7 +7,7 @@ brochureUrl: "https://mp.weixin.qq.com/s/8bsCaey8MtUZk_aTpUDopg"
 location: "Online"
 role: "Panelist"
 talkTime: "20:00–21:00 (UTC+8)"
-cover: "/images/speaking/aws-ug-agent-governance-roundtable-2026/roundtable-livestream.png"
+cover: "/images/speaking/aws-ug-agent-governance-roundtable-2026/poster.jpg"
 tags: ["ai", "agents", "aws", "governance"]
 summary: "Five community and industry practitioners asked what is left to organize and govern once models can call tools and act inside business systems."
 showTableOfContents: false
@@ -17,7 +17,7 @@ showDate: false
 ---
 
 <div class="talk-hero">
-  <img src="/images/speaking/aws-ug-agent-governance-roundtable-2026/roundtable-livestream.png" alt="Six participants in the AWS User Group livestream room for the roundtable on Agent organization and governance, with Pin Xiong in the top-right tile">
+  <img src="/images/speaking/aws-ug-agent-governance-roundtable-2026/poster.jpg" alt="Event poster for the AWS User Group roundtable on Agent organization and governance, showing portraits of the five speakers including Pin Xiong, the topic and the 27 December 2026 date">
 </div>
 
 <div class="talk-facts">
