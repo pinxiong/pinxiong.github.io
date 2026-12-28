@@ -1,6 +1,6 @@
 ---
 title: "DuckDB Under the Hood, Part 2: How Columnar Storage, Zonemaps and Compression Avoid Reading Data"
-date: 2026-12-28
+date: 2026-12-29
 draft: false
 description: "A source-level look at DuckDB columnar storage: zonemaps, per-segment compression, ordered vs random data and Amazon Athena."
 tags: ["ai", "agents", "duckdb", "database", "olap", "storage", "architecture"]
@@ -123,7 +123,7 @@ That distinction explains why zonemaps help. Without statistics, the engine has 
 
 ![Without statistics every row group must be read, while a zonemap compares the filter against one min-max pair per row group](/images/duckdb-under-the-hood-part-2/F4-what-is-zonemap.png)
 
-*Figure 4: The top panel shows a scan with no statistics, where every row group is read to test the predicate. The lower panels show the real `order_date` zonemaps of RG0, RG9 and RG10 in `orders_ordered.duckdb` against `order_date >= 2026-01-01`. For RG10, dropping the filter means the scan reads the projected `amount` segment without evaluating a date predicate.*
+*Figure 4: The left panel shows a scan with no statistics, where every row group is read to test the predicate. The right panel shows the real `order_date` zonemaps of RG0, RG9 and RG10 in `orders_ordered.duckdb` against `order_date >= 2026-01-01`. For RG10, dropping the filter means the scan reads the projected `amount` segment without evaluating a date predicate.*
 
 DuckDB creates zonemaps automatically for the columns of general-purpose data types and uses them both for predicate pushdown into scans and for computing aggregations.[4] For the predicate `order_date >= DATE '2026-01-01'`, the engine compares the cutoff against each row group's `[min, max]` range:
 
