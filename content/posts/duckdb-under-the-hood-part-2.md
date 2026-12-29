@@ -1,6 +1,6 @@
 ---
 title: "DuckDB Under the Hood, Part 2: How Columnar Storage, Zonemaps and Compression Avoid Reading Data"
-date: 2026-12-29
+date: 2026-12-28
 draft: false
 description: "A source-level look at DuckDB columnar storage: zonemaps, per-segment compression, ordered vs random data and Amazon Athena."
 tags: ["ai", "agents", "duckdb", "database", "olap", "storage", "architecture"]
