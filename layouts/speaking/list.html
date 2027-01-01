@@ -32,6 +32,9 @@
                 {{ with .Params.brochureUrl }}
                   <a class="talk-card-ext" href="{{ . }}" target="_blank" rel="noopener">Event guide ↗</a>
                 {{ end }}
+                {{ with .Params.replayUrl }}
+                  <a class="talk-card-ext" href="{{ . }}" target="_blank" rel="noopener">Watch replay ↗</a>
+                {{ end }}
                 {{ with .Params.eventUrl }}
                   <a class="talk-card-ext" href="{{ . }}" target="_blank" rel="noopener">Speakers page ↗</a>
                 {{ end }}
